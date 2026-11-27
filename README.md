@@ -90,7 +90,7 @@ Nessa análise fizemos relação entre a horas de estudo e as notas da prova usa
 
 ## Expectativa de vida
 
-foi feita nessa atividade a análise da relação entre a expectativa de vida em função dos anos, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência, sendo uma ferramenta visual para tornar a análise mais intuitiva e didática, feita através do Power Bi.
+Foi feita nessa atividade a análise da relação entre a expectativa de vida em função dos anos, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência, sendo uma ferramenta visual para tornar a análise mais intuitiva e didática, feita através do Power Bi.
 
 
 <img width="1312" height="734" alt="image" src="https://github.com/user-attachments/assets/f64611ee-6671-4023-b733-b3aa1f2beffa" />
@@ -98,9 +98,13 @@ foi feita nessa atividade a análise da relação entre a expectativa de vida em
 
 ## Gráfico de regressão linear: idade média ao casar
 
+Nessa análise fizemos relação entres idade ao casar para homens e mulheres , para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência, buscando tornar o entendimento claro e de fácil interpretação.
+
 <img width="1523" height="673" alt="image" src="https://github.com/user-attachments/assets/67ecc9e2-301a-4efe-8e6c-c7e2ffedd085" />
 
 ## Segmentação de dados Power Bi investimentos 
+
+Segmentação de dados para representação dos investimentos 
 
 <img width="1100" height="616" alt="image" src="https://github.com/user-attachments/assets/1844b23b-e629-4576-a937-9e229cd42165" />
 
