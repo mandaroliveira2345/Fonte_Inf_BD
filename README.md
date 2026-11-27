@@ -108,3 +108,8 @@ Segmentação de dados para representação visual dos investimentos, atividade 
 
 <img width="1100" height="616" alt="image" src="https://github.com/user-attachments/assets/1844b23b-e629-4576-a937-9e229cd42165" />
 
+## Certificado do curso de Power Bi
+
+<img width="1125" height="789" alt="image" src="https://github.com/user-attachments/assets/ba7ddbbe-eb26-493e-a829-d52391e86465" />
+
+
