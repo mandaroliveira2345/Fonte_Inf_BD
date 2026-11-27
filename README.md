@@ -84,9 +84,14 @@ Nessa atividade fizemos a análise da relação entre a venda de sorvetes em fun
 
 ## Relação entre horas de estudo e nota da prova
 
+Nessa análise fizemos relação entre a horas de estudo e as notas da prova usando o Excel, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência, buscando tornar o entendimento claro e de fácil interpretação.
+
 <img width="1274" height="691" alt="image" src="https://github.com/user-attachments/assets/65b86f27-5ff9-433b-9a4d-1f720c050682" />
 
 ## Expectativa de vida
+
+foi feita nessa atividade a análise da relação entre a venda de sorvetes em função da temperatura através do google colab, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência.
+
 
 <img width="1312" height="734" alt="image" src="https://github.com/user-attachments/assets/f64611ee-6671-4023-b733-b3aa1f2beffa" />
 
