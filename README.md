@@ -90,7 +90,7 @@ Nessa análise fizemos relação entre a horas de estudo e as notas da prova usa
 
 ## Expectativa de vida
 
-foi feita nessa atividade a análise da relação entre a venda de sorvetes em função da temperatura através do google colab, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência.
+foi feita nessa atividade a análise da relação entre a expectativa de vida em função dos anos, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência, sendo uma ferramenta visual para tornar a análise mais intuitiva e didática, feita através do Power Bi.
 
 
 <img width="1312" height="734" alt="image" src="https://github.com/user-attachments/assets/f64611ee-6671-4023-b733-b3aa1f2beffa" />
