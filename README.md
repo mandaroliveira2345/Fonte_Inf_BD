@@ -81,6 +81,10 @@ Dessa forma a análise foi feita de maneira eficiente, tornando sua visualizaç�
 
 <img width="1274" height="691" alt="image" src="https://github.com/user-attachments/assets/65b86f27-5ff9-433b-9a4d-1f720c050682" />
 
+## Expectativa de vida
+
+<img width="1312" height="734" alt="image" src="https://github.com/user-attachments/assets/f64611ee-6671-4023-b733-b3aa1f2beffa" />
+
 
 ## Gráfico de regressão linear: idade média ao casar
 
