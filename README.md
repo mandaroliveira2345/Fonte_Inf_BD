@@ -69,11 +69,16 @@ Dessa forma a análise foi feita de maneira eficiente, tornando sua visualizaç�
 <img width="1314" height="739" alt="image" src="https://github.com/user-attachments/assets/a713e79f-dc71-4da2-bd7f-8c091061c1ea" />
 
 ## Atividade de Regressão Linear: venda de sorvetes - Excel
-Nessa atividade fizemos a análise da relação entre a venda de sorvetes em função da temperatura, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão no excel.
+
+Nessa atividade fizemos a análise da relação entre a venda de sorvetes em função da temperatura, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência no excel.
+
 <img width="1354" height="715" alt="image" src="https://github.com/user-attachments/assets/7cdb5060-0c37-4e86-9faa-7af0bd770034" />
 
 
 ## Atividade de Regressão Linear: venda de sorvetes - Google colab
+
+Nessa atividade fizemos a análise da relação entre a venda de sorvetes em função da temperatura através do google colab, para estabelecer uma interação entre as variavéis através da visualização por meio de um grafico de dispersão com limha de tendência.
+
 
 <img width="806" height="500" alt="image" src="https://github.com/user-attachments/assets/8296aada-5601-4569-8d65-abf24ceb6b49" />
 
