@@ -104,7 +104,7 @@ Nessa análise fizemos relação entres idade ao casar para homens e mulheres , 
 
 ## Segmentação de dados Power Bi investimentos 
 
-Segmentação de dados para representação dos investimentos 
+Segmentação de dados para representação visual dos investimentos, atividade realizada na prova. 
 
 <img width="1100" height="616" alt="image" src="https://github.com/user-attachments/assets/1844b23b-e629-4576-a937-9e229cd42165" />
 
