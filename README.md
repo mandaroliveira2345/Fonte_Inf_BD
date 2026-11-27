@@ -75,9 +75,12 @@ Dessa forma a análise foi feita de maneira eficiente, tornando sua visualizaç�
 
 ## Atividade de Regressão Linear: venda de sorvetes - Google colab
 
-
-
 <img width="806" height="500" alt="image" src="https://github.com/user-attachments/assets/8296aada-5601-4569-8d65-abf24ceb6b49" />
+
+## Relação entre horas de estudo e nota da prova
+
+<img width="1274" height="691" alt="image" src="https://github.com/user-attachments/assets/65b86f27-5ff9-433b-9a4d-1f720c050682" />
+
 
 ## Gráfico de regressão linear: idade média ao casar
 
